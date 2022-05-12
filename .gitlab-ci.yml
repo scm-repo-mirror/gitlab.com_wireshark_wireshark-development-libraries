@@ -1,0 +1,8 @@
+image: python:3-alpine
+
+pages:
+  script:
+    - ./tools-generate-indexes.py
+  artifacts:
+    paths:
+      - public
