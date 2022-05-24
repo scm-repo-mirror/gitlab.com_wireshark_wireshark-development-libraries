@@ -53,13 +53,6 @@ CRT: MSVCRT.DLL
 Local changes: The package was created as described in README.Wireshark.
                (Basically, copy upstream .dll and include, create .lib)
 
-Package: json-glib-1.0.2-4.31-win64ws.zip
-Location: http://download.opensuse.org/repositories/windows:/mingw:/win64/openSUSE_Leap_42.3/noarch/
-Description: JSON-GLib library for Windows
-License: GNU LGPL
-CRT: MSVCRT.DLL
-Local changes: The package was created as described in README.Wireshark.
-
 Packages: krb5-1.17-1-win64ws.zip
 Location: https://web.mit.edu/kerberos/
 Decription: Kerberos 1.17 built using Visual C++ 2017
@@ -215,7 +208,7 @@ License: zlib license
 CRT: Universal CRT
 Local changes: The package was created as described in README.Wireshark
 
-Package: zstd-1.4.0-win64ws.zip
+Package: zstd-1.5.2-1-win64ws.zip
 Location: https://github.com/microsoft/vcpkg/tree/master/ports/zstd
 Description: Zstandard is a real-time compression algorithm, providing high compression ratios.
 License: BSD
