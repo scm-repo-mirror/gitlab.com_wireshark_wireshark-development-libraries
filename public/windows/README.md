@@ -102,6 +102,13 @@ License: MIT
 CRT: Universal CRT
 Local changes: msvc2017 version taken from the releases page, 5.2.4-release1 (commit dbcb2a80)
 
+Package: lua-5.3.6-unicode-win64-vc14-1.zip
+Location: https://gitlab.com/jvalverde/lua53-wireshark-devlibs
+Description: Fork of github.com/Lekensteyn/lua-unicode for Lua 5.3.
+License: MIT
+CRT: Universal CRT
+Local changes: None.
+
 Package: lz4-1.9.3-1-win64ws.zip
 Location: https://lz4.github.io/lz4
 Description: LZ4 is lossless compression algorithm
