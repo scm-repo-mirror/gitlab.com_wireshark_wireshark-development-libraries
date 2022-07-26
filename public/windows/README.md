@@ -14,19 +14,19 @@ them.
 The packages in this repository came from a number of locations and have
 been released under different licenses.
 
-Package: vcpkg-export-20210609-1-win64ws.zip
+Package: vcpkg-export-20220726-1-win64ws.zip
 Location: https://github.com/Microsoft/vcpkg
 Description: Windows library bundle created using `vcpkg export`
 Included libraries, versions, and licenses:
   Dirent 1.23.2, MIT
   Gettext 0.21 (provides intl, LGPL-2.1-or-later)
-  GLib2 2.66.4, LGPL-2.1-or-later
-  Libffi 3.3, MIT
-  Libiconv 1.16, GPL-3.0-or-later & LGPL-2.1-or-later
+  GLib2 2.72.3, LGPL-2.1-or-later
+  Libffi 3.4, MIT
+  Libiconv 1.17, GPL-3.0-or-later & LGPL-2.1-or-later
   Liblzma 5.2.5, public domain
-  Libxml2 2.9.10, MIT
-  PCRE 8.44, BSD
-  Zlib 1.2.11, zlib/libpng
+  Libxml2 2.9.14, MIT
+  PCRE 8.45, BSD
+  Zlib 1.2.12, zlib/libpng
 CRT: Universal CRT
 Local changes: Created using https://gitlab.com/geraldcombs/wireshark-vcpkg-scripts
 
