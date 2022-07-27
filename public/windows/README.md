@@ -28,7 +28,7 @@ Included libraries, versions, and licenses:
   PCRE 8.45, BSD
   Zlib 1.2.12, zlib/libpng
 CRT: Universal CRT
-Local changes: Created using https://gitlab.com/geraldcombs/wireshark-vcpkg-scripts
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 Package: brotli-1.0.9-1-win64ws.zip
 Location: https://github.com/google/brotli
@@ -37,12 +37,12 @@ License: MIT
 CRT: Universal CRT
 Local Change: Compiled using vcpkg and Visual Studio 2019
 
-Package: c-ares-1.17.2-1-win64ws.zip
+Package: c-ares-1.18.1-1-win64ws.zip
 Location: http://c-ares.haxx.se/
 Description: Asynchronous DNS resolver library.
 License: MIT
 CRT: Universal CRT
-Local changes: Created using https://gitlab.com/geraldcombs/wireshark-vcpkg-scripts
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 Package: gnutls-3.6.3-1-win64ws.zip
 Location: https://git.lekensteyn.nl/peter/wireshark-notes/tree/windows-libs/make-gnutls-libs-zip.sh?id=b86878e458d5d7deb21218ce6598b98af4ed7ec2
@@ -116,19 +116,19 @@ License: BSD
 CRT: Universal CRT
 Local Change: Compiled using vcpkg and Visual Studio 2019
 
-Package: nghttp2-1.44.0-1-win64ws.zip
+Package: nghttp2-1.46.0-1-win64ws.zip
 Location: https://www.nghttp2.org
 Description: nghttp2 is an implementation of HTTP/2 and its header compression algorithm HPACK in C
 License: MIT
 CRT: Universal CRT
-Local Change: Compiled using vcpkg and Visual Studio 2019
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-Package: pcre2-10.39-1-win64ws.zip
+Package: pcre2-10.40-1-win64ws.zip
 Location: https://www.pcre.org/
 Description: Perl Compatible Regular Expression library
 License: BSD
 CRT: Universal CRT
-Local Change: Compiled using vcpkg and Visual Studio 2019
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 Package: snappy-1.1.9-1-win64ws.zip
 Location: https://google.github.io/snappy
