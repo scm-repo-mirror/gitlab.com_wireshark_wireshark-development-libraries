@@ -30,6 +30,13 @@ Included libraries, versions, and licenses:
 CRT: Universal CRT
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
+Package: bcg729-1.1.1-1-win64ws.zip
+Location: http://www.belledonne-communications.com/bcg729.html
+Description: bcg729 is a G.729A decoder / encoder
+License: GNU GPLv2
+CRT: MSVCRT.DLL
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 Package: brotli-1.0.9-1-win64ws.zip
 Location: https://github.com/google/brotli
 Description: Brotli is lossless compression algorithm
@@ -200,13 +207,6 @@ Description: SpanDSP is a library of DSP functions for telephony
 License: GNU LGPLv2.1
 CRT: MSVCRT.DLL
 Local changes: Removed FAX related files to decrease library size. See README.Wireshark file in archive for details
-
-Package: bcg1.0.4-win64ws.zip
-Location: http://www.belledonne-communications.com/bcg729.html
-Description: bcg729 is a G.729A decoder / encoder
-License: GNU GPLv2
-CRT: MSVCRT.DLL
-Local changes: None
 
 Package: minizip-1.2.11-4-win64ws.zip
 Location: https://github.com/microsoft/vcpkg/tree/master/ports/minizip
