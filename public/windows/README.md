@@ -169,7 +169,7 @@ Description: NSIS plugin to determine if a given executable (name) is running. U
 License:  FindProc (http://nsis.sourceforge.net/Find_Process_By_Name#Copyright)
 Local Change: None
 
-Package: npcap-1.70.exe
+Package: npcap-1.71.exe
 Location: https://nmap.org/npcap/
 Description: Windows packet capture driver
 License: Npcap. https://raw.githubusercontent.com/nmap/npcap/master/LICENSE
