@@ -143,6 +143,14 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: nghttp3-0.7.0-1-win64ws.zip
+
+Location: https://github.com/ngtcp2/nghttp3  
+Description: nghttp3 is an implementation of RFC 9114 HTTP/3 mapping over QUIC and RFC 9204 QPACK in C  
+License: MIT  
+CRT: Universal CRT  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: pcre2-10.40-1-win64ws.zip
 
 Location: https://www.pcre.org/  
