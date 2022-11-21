@@ -44,7 +44,7 @@ def index_dir(sys_path, rel_path=None):
         entries = list(dir_it)
 
     entries = [e for e in entries if e.name != 'index.html']
-    entries.sort(key=lambda x: x.name)
+    entries.sort(key=lambda x: x.name).reverse()
 
     # XXX Make the output YAML?
     with open(os.path.join(idx_path, 'index.html'), 'w') as idx_f:
