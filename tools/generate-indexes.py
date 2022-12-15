@@ -45,10 +45,11 @@ def index_dir(sys_path, rel_path=None):
 
     entries = [e for e in entries if e.name != 'index.html']
     entries.sort(key=lambda x: x.name)
-    try:
-        entries.reverse()
-    except AttributeError:
-        pass
+    # Directories first, files in reverse order
+    dir_entries = [e for e in entries if e.is_dir()]
+    file_entries = [e for e in entries if not e.is_dir()]
+    file_entries.reverse()
+    entries = dir_entries + file_entries
 
     # XXX Make the output YAML?
     with open(os.path.join(idx_path, 'index.html'), 'w') as idx_f:
