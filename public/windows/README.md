@@ -264,3 +264,11 @@ Description: Opus is a codec for interactive speech and audio transmission over 
 License: BSD  
 CRT: Universal CRT  
 Local changes: None  
+
+### Package: speexdsp-1.21.1-1-win64ws.zip
+
+Location: https://www.speex.org
+Description: Speex is an Open Source/Free Software patent-free audio compression format designed for speech.
+License: BSD
+CRT: Universal CRT
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
