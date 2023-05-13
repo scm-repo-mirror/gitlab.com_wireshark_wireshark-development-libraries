@@ -63,10 +63,12 @@ Location: https://git.lekensteyn.nl/peter/wireshark-notes/tree/windows-libs/make
 Description: Fedora 29 MinGW64 packages including gnutls, gcc, gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
 License: GNU LGPL  
 CRT: MSVCRT.DLL  
-Local changes: The package was created as described in README.Wireshark. (Basically, copy upstream .dll and include, create .lib)  
-Packages: krb5-1.17-1-win64ws.zip  
+Local changes: The package was created as described in README.Wireshark. (Basically, copy upstream .dll and include, create .lib)
+
+### Package: krb5-1.20.1-1-arm64-windows-ws.zip, krb5-1.20.1-1-x64-windows-ws.zip
+
 Location: https://web.mit.edu/kerberos/  
-Decription: Kerberos 1.17 built using Visual C++ 2017  
+Decription: Kerberos 1.20.1 built using Visual C++ 2022  
 Licence: MIT  
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
