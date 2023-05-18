@@ -212,12 +212,12 @@ Description: Windows USB packet capture driver
 License: GPLv2 for USBPcapDriver and BSD 2-Clause for USBPcapCMD  
 Local changes: None  
 
-### Package: WinSparkle-0.5.7.zip
+### Package: WinSparkle-0.8.0-4-gb320893.zip
 
 Location: http://www.winsparkle.org/  
 Description: Windows software update library  
 License: MIT  
-Local changes: None.  
+Local changes: Built without OpenSSL.
 
 ### Package: libssh-0.9.5-win64ws.zip
 
