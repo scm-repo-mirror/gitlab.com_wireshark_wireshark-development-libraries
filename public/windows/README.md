@@ -73,13 +73,13 @@ Licence: MIT
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libgcrypt-1.10.1-2-win64ws.zip
+### Package: libgcrypt-1.10.2-2-win64ws.zip
 
-Location: https://gnupg.org/download/index.html#libgcrypt  
+Location: https://packages.msys2.org/base/mingw-w64-libgcrypt  
 Description: Libgcrypt encryption library plus libgpg-error.  
 License: GNU LGPL and GPL  
 CRT: MSVCRT.DLL  
-Local changes: The package was created from Debian's packages as described in README.Wireshark.  
+Local changes: The package was created from MSYS2 packages as described in README.Wireshark.  
 
 ### Package: libilbc-2.0.2-3-win64ws
 
