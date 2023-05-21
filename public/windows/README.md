@@ -57,13 +57,13 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: gnutls-3.6.3-1-win64ws.zip
+### Package: gnutls-3.7.9-1-win64ws.zip
 
-Location: https://git.lekensteyn.nl/peter/wireshark-notes/tree/windows-libs/make-gnutls-libs-zip.sh?id=b86878e458d5d7deb21218ce6598b98af4ed7ec2  
-Description: Fedora 29 MinGW64 packages including gnutls, gcc, gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
+Location: https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/gnutls/gitlab-ci.yml  
+Description: GnuTLS built with MSYS2 dependencies including gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
 License: GNU LGPL  
-CRT: MSVCRT.DLL  
-Local changes: The package was created as described in README.Wireshark. (Basically, copy upstream .dll and include, create .lib)
+CRT: Universal CRT  
+Local changes: The package was created as described in README.Wireshark.
 
 ### Package: krb5-1.20.1-1-arm64-windows-ws.zip, krb5-1.20.1-1-x64-windows-ws.zip
 
