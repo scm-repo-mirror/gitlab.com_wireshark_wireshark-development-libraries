@@ -59,11 +59,11 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 ### Package: gnutls-3.7.9-1-win64ws.zip
 
-Location: https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/gnutls/gitlab-ci.yml  
+Location: https://gnutls.org/
 Description: GnuTLS built with MSYS2 dependencies including gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
 License: GNU LGPL  
 CRT: Universal CRT  
-Local changes: The package was created as described in README.Wireshark.
+Local changes: [Compiled using MSYS2](https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/gnutls/gitlab-ci.yml)  
 
 ### Package: krb5-1.20.1-1-arm64-windows-ws.zip, krb5-1.20.1-1-x64-windows-ws.zip
 
@@ -97,6 +97,14 @@ License: Apache License 2.0
 CRT: Universal CRT (static)  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
+### Package: libssh-0.9.5-win64ws.zip
+
+Location: https://www.libssh.org  
+Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
+License: GNU LGPL  
+CRT: Universal CRT  
+Local Change: [Compiled using vcpkg and Visual Studio 2019](https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/libssh/gitlab-ci.yml)  
+
 ### Package: libpcap-1.10.1-1-win64ws
 
 Location: https://www.tcpdump.org/  
@@ -105,21 +113,13 @@ License: BSD-3-Clause
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: lua-5.2.4_Win64_dllw4_lib.zip
-
-Location: http://luabinaries.sourceforge.net/  
-Description: The Lua scripting language  
-License: MIT  
-CRT: MSVCRT.DLL  
-Local changes: lua52.def generated with Dependency Walker and lua52.lib generated with MSVC lib  
-
-### Package: lua-5.2.4-unicode-win64-vc14.zip
+### Package: lua-5.2.4-unicode-win64-vc14.zip, lua-5.2.4-unicode-arm64-windows-vc17.zip
 
 Location: https://github.com/Lekensteyn/lua-unicode  
 Description: The Lua scripting language (patched for UTF-8 support on Windows).  
 License: MIT  
 CRT: Universal CRT  
-Local changes: msvc2017 version taken from the releases page, 5.2.4-release1 (commit dbcb2a80)  
+Local changes: Compiled using Visual Studio as described in README.Wireshark  
 
 ### Package: lua-5.3.6-unicode-win64-vc14-1.zip
 
@@ -218,14 +218,6 @@ Location: http://www.winsparkle.org/
 Description: Windows software update library  
 License: MIT  
 Local changes: Built without OpenSSL.
-
-### Package: libssh-0.9.5-win64ws.zip
-
-Location: https://www.libssh.org  
-Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
-License: GNU LGPL  
-CRT: Universal CRT  
-Local Change: Compiled using vcpkg and Visual Studio 2019  
 
 ### Package: sbc-1.3-1-win64ws.zip
 
