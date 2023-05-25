@@ -97,7 +97,15 @@ License: Apache License 2.0
 CRT: Universal CRT (static)  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: libssh-0.9.5-win64ws.zip
+### Package: libsmi-2021-01-15-1-*-windows-ws.zip
+
+Location: http://www.ibr.cs.tu-bs.de/projects/libsmi/  
+Description: a library that allows management applications to access SMI MIB module definitions.  
+License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)  
+CRT: Universal CRT  
+Local changes: The package was created as described in README.Wireshark.  
+
+### Package: libssh-0.10.5-1-*-mingw-dynamic-ws.zip
 
 Location: https://www.libssh.org  
 Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
@@ -183,13 +191,6 @@ Location: https://www.wireshark.org/docs/
 Description: Wireshark User's Guide in Microsoft's "Compressed HTML Help" format  
 License: GPL  
 Local Change: None.  
-
-### Package: libsmi-svn-40773-win32ws.zip
-
-Location: http://www.ibr.cs.tu-bs.de/projects/libsmi/  
-Description: a library that allows management applications to access SMI MIB module definitions.  
-License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)  
-Local changes: The package was created as described in README.Wireshark.  
 
 ### Package: FindProc.zip
 
