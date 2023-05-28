@@ -81,7 +81,7 @@ License: GNU LGPL and GPL
 CRT: MSVCRT.DLL  
 Local changes: The package was created from MSYS2 packages as described in README.Wireshark.  
 
-### Package: libilbc-2.0.2-3-win64ws
+### Package: libilbc-2.0.2-4-*-windows-ws.zip
 
 Location: https://github.com/ShiftMediaProject/libilbc/releases  
 Description: iLBC decoder / encoder  
@@ -169,6 +169,14 @@ License: BSD
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: sbc-2.0-1-*-windows-ws.zip
+
+Location: https://www.kernel.org/pub/linux/bluetooth  
+Description: SBC is a digital audio encoder and decoder used to transfer data to Bluetooth audio output devices like headphones or loudspeakers  
+License: GNU GPLv2  
+CRT: Universal CRT  
+Local changes: None  
+
 ### Package: snappy-1.1.9-1-win64ws.zip
 
 Location: https://google.github.io/snappy  
@@ -176,6 +184,14 @@ Description: Snappy is a compression/decompression library
 License: BSD  
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
+
+### Package: spandsp-0.0.6-3-*-windows-ws.zip
+
+Location: http://www.soft-switch.org/  
+Description: SpanDSP is a library of DSP functions for telephony  
+License: GNU LGPLv2.1  
+CRT: Universal CRT  
+Local changes: Removed FAX related files to decrease library size. See README.Wireshark file in archive for details  
 
 ### Package: AirPcap_Devpack_4_1_0_1622.zip
 
@@ -219,22 +235,6 @@ Location: http://www.winsparkle.org/
 Description: Windows software update library  
 License: MIT  
 Local changes: Built without OpenSSL.
-
-### Package: sbc-1.3-1-win64ws.zip
-
-Location: https://www.kernel.org/pub/linux/bluetooth  
-Description: SBC is a digital audio encoder and decoder used to transfer data to Bluetooth audio output devices like headphones or loudspeakers  
-License: GNU GPLv2  
-CRT: MSVCRT.DLL  
-Local changes: None  
-
-### Package: spandsp-0.0.6-2-win64ws.zip
-
-Location: http://www.soft-switch.org/  
-Description: SpanDSP is a library of DSP functions for telephony  
-License: GNU LGPLv2.1  
-CRT: MSVCRT.DLL  
-Local changes: Removed FAX related files to decrease library size. See README.Wireshark file in archive for details  
 
 ### Package: minizip-1.2.11-4-win64ws.zip
 
