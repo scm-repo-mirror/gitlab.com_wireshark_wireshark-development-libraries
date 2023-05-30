@@ -185,7 +185,7 @@ License: BSD
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: spandsp-0.0.6-3-*-windows-ws.zip
+### Package: spandsp-0.0.6-5-*-windows-ws.zip
 
 Location: http://www.soft-switch.org/  
 Description: SpanDSP is a library of DSP functions for telephony  
