@@ -129,14 +129,6 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Compiled using Visual Studio as described in README.Wireshark  
 
-### Package: lua-5.3.6-unicode-win64-vc14-1.zip
-
-Location: https://gitlab.com/jvalverde/lua53-wireshark-devlibs  
-Description: Fork of github.com/Lekensteyn/lua-unicode for Lua 5.3.  
-License: MIT  
-CRT: Universal CRT  
-Local changes: None.  
-
 ### Package: lz4-1.9.3-1-win64ws.zip
 
 Location: https://lz4.github.io/lz4  
