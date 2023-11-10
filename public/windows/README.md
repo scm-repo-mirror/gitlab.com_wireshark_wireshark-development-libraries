@@ -49,7 +49,7 @@ License: MIT
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: c-ares-1.18.1-1-win64ws.zip
+### Package: c-ares-1.19.1-1-arm64-windows-ws.zip, c-ares-1.19.1-1-x64-windows-ws.zip
 
 Location: http://c-ares.haxx.se/  
 Description: Asynchronous DNS resolver library.  
@@ -228,13 +228,13 @@ Description: Windows software update library
 License: MIT  
 Local changes: Built without OpenSSL.
 
-### Package: minizip-1.2.11-4-win64ws.zip
+### Package: minizip-1.3-1-arm64-windows-ws.zip, minizip-1.3-1-x64-windows-ws.zip
 
-Location: https://github.com/microsoft/vcpkg/tree/master/ports/minizip  
+Location: https://github.com/madler/zlib  
 Description: minizip is a zip manipulation library written in C  
 License: zlib license  
 CRT: Universal CRT  
-Local changes: The package was created as described in README.Wireshark  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: zstd-1.5.2-1-win64ws.zip
 
