@@ -2,18 +2,17 @@
 
 ## Overview
 
-This repository contains the libraries necessary to compile Wireshark for
-64-bit Windows. You can download and unpack them by hand, but it's much
+This repository contains the libraries necessary to compile Wireshark
+for Windows. You can download and unpack them by hand, but it's much
 easier to run `cmake` from the main Wireshark source directory, which
-automatically downloads the files your local library directory and unpacks
-them.
-
+automatically downloads the files your local library directory and
+unpacks them.
 
 ## Packages
 
 The packages in this repository came from a number of locations and have
-been released under different licenses.
-
+been released under different licenses. Most of them were built using CI
+jobs defined at https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
 
 ### Package: vcpkg-export-20220726-1-win64ws.zip
 
@@ -97,7 +96,7 @@ License: Apache License 2.0
 CRT: Universal CRT (static)  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: libsmi-2021-01-15-1-*-windows-ws.zip
+### Package: libsmi-2021-01-15-2-*-windows-ws.zip
 
 Location: http://www.ibr.cs.tu-bs.de/projects/libsmi/  
 Description: a library that allows management applications to access SMI MIB module definitions.  
