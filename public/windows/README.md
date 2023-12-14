@@ -112,13 +112,13 @@ License: GNU LGPL
 CRT: Universal CRT  
 Local Change: [Compiled using vcpkg and Visual Studio 2019](https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/libssh/gitlab-ci.yml)  
 
-### Package: libpcap-1.10.1-1-win64ws
+### Package: libpcap-1.10.4-1-arm64-windows-ws.zip, libpcap-1.10.4-1-x64-windows-ws.zip  
 
 Location: https://www.tcpdump.org/  
 Description: Packet capture library  
 License: BSD-3-Clause  
 CRT: Universal CRT  
-Local Change: Compiled using vcpkg and Visual Studio 2019  
+Local Change: Compiled using vcpkg and Visual Studio 2022
 
 ### Package: lua-5.2.4-unicode-win64-vc14.zip, lua-5.2.4-unicode-arm64-windows-vc17.zip
 
