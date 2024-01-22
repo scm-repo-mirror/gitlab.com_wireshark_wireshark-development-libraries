@@ -56,7 +56,7 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: gnutls-3.8.2-1-arm64-mingw-dynamic-ws.zip, gnutls-3.8.2-1-x64-mingw-dynamic-ws.zip
+### Package: gnutls-3.8.3-1-arm64-mingw-dynamic-ws.zip, gnutls-3.8.3-1-x64-mingw-dynamic-ws.zip
 
 Location: https://gnutls.org/
 Description: GnuTLS built with MSYS2 dependencies including gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
