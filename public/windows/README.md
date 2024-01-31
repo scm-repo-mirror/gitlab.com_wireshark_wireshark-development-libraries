@@ -104,13 +104,13 @@ License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libssh-0.10.5-1-*-mingw-dynamic-ws.zip
+### Package: libssh-0.10.6plus-1-*-mingw-dynamic-ws.zip
 
 Location: https://www.libssh.org  
 Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
 License: GNU LGPL  
 CRT: Universal CRT  
-Local Change: [Compiled using vcpkg and Visual Studio 2019](https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/libssh/gitlab-ci.yml)  
+Local Change: [Compiled using MinGW-w64 and Visual Studio 2019](https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/libssh/gitlab-ci.yml)  
 
 ### Package: libpcap-1.10.4-1-arm64-windows-ws.zip, libpcap-1.10.4-1-x64-windows-ws.zip  
 
