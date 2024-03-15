@@ -120,7 +120,7 @@ License: BSD-3-Clause
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2022
 
-### Package: lua-5.2.4-unicode-win64-vc14.zip, lua-5.2.4-unicode-arm64-windows-vc17.zip
+### Package: lua-5.4.6-unicode-arm64-windows-vc14.zip, lua-5.4.6-unicode-win64-vc14.zip
 
 Location: https://github.com/Lekensteyn/lua-unicode  
 Description: The Lua scripting language (patched for UTF-8 support on Windows).  
