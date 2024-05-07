@@ -136,7 +136,7 @@ License: BSD
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: nghttp2-1.57.0-1-arm64-windows-ws.zip, nghttp2-1.57.0-1-x64-windows-ws.zip
+### Package: nghttp2-1.61.0-1-arm64-windows-ws.zip, nghttp2-1.61.0-1-x64-windows-ws.zip
 
 Location: https://www.nghttp2.org  
 Description: nghttp2 is an implementation of HTTP/2 and its header compression algorithm HPACK in C  
