@@ -152,6 +152,14 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: opencore-amr-0.1.6-1-arm64-mingw-dynamic-ws.zip, opencore-amr-0.1.6-1-x64-mingw-dynamic-ws.zip
+
+Location: https://packages.msys2.org/base/mingw-w64-opencore-amr  
+Description: OpenCORE AMR codecs
+License: GNU LGPL and GPL  
+CRT: MSVCRT.DLL  
+Local changes: The package was created from MSYS2 packages as described in README.Wireshark.  
+
 ### Package: pcre2-10.40-1-win64ws.zip
 
 Location: https://www.pcre.org/  
