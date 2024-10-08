@@ -56,7 +56,7 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: falcosecurity-libs-0.17.1-1-arm64-ws.zip, falcosecurity-libs-0.17.1-1-x64-ws.zip
+### Package: falcosecurity-libs-0.18.1-1-arm64-ws.zip, falcosecurity-libs-0.18.1-1-x64-ws.zip
 
 Location: https://github.com/falcosecurity/libs  
 Description: System call capture and inspection  
