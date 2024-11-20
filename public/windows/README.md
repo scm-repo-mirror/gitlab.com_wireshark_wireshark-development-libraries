@@ -64,7 +64,7 @@ License: Apache 2.0
 CRT: Universal CRT  
 Local Change: Compiled using Visual Studio 2022  
 
-### Package: falcosecurity-plugins-2024-06-05-1-1-arm64-ws.zip falcosecurity-plugins-2024-06-05-1-1-x64-ws.zip  
+### Package: falcosecurity-plugins-2024-07-30-2-arm64-ws.zip falcosecurity-plugins-2024-07-30-2-x64-ws.zip
 
 Location: https://github.com/falcosecurity/plugins  
 Description: Data source plugins for Falco libs
