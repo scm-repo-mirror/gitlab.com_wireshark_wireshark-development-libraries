@@ -27,10 +27,3 @@ Build site:
       --form "S3_BUCKET_DEV_LIBS=$S3_BUCKET_DEV_LIBS"
       --form "S3_ENDPOINT_DEV_LIBS=$S3_ENDPOINT_DEV_LIBS"
       "https://dev-libs.wireshark.org/hooks/deploy-to-production"
-
-pages:
-  script:
-    - ./tools/generate-indexes.py
-  artifacts:
-    paths:
-      - public
