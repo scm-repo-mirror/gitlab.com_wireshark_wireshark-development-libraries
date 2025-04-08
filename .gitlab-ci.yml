@@ -1,8 +1,34 @@
 image: python:3-alpine
 
-pages:
+stages:
+  - build
+
+Build site:
+  stage: build
+  image: debian:stable-slim
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  script:
+    - umask 0022
+    - ./tools/generate-indexes.py
+    - tar --create --preserve-permissions --file public.tar public
+    - curl https://dl.min.io/client/mc/release/linux-amd64/mc --create-dirs -o $HOME/minio/mc
+    - chmod +x $HOME/minio/mc
+    - export PATH=$PATH:$HOME/minio/
+    - mc alias set staging "$S3_ENDPOINT_DEV_LIBS" "$AWS_ACCESS_KEY_ID" "$AWS_SECRET_ACCESS_KEY"
+    - mc cp --preserve public.tar "staging/$S3_BUCKET_DEV_LIBS"
+    - curl
+      --silent
+      --show-error
+      --header "X-Webhook-Token:$WEBHOOK_TOKEN"
+      --request POST
+      --form "AWS_ACCESS_KEY_ID=$AWS_RO_ACCESS_KEY_ID"
+      --form "AWS_SECRET_ACCESS_KEY=$AWS_RO_SECRET_ACCESS_KEY"
+      --form "S3_BUCKET_DEV_LIBS=$S3_BUCKET_DEV_LIBS"
+      --form "S3_ENDPOINT_DEV_LIBS=$S3_ENDPOINT_DEV_LIBS"
+      "https://dev-libs.wireshark.org/hooks/deploy-to-production"
+
+pages:
   script:
     - ./tools/generate-indexes.py
   artifacts:
