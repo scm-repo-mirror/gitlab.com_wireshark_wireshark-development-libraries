@@ -3,17 +3,19 @@ stages:
 
 Build site:
   stage: build
-  image: python:3-alpine
+  image: python:3
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
   script:
-    - apk add curl tar
+    - DEBIAN_FRONTEND=noninteractive apt-get update
+    - DEBIAN_FRONTEND=noninteractive apt-get --yes install git-restore-mtime
     - umask 0022
+    - git restore-mtime --commit-time
     - ./tools/generate-indexes.py
     - tar --create --preserve-permissions --file public.tar public
-    - curl https://dl.min.io/client/mc/release/linux-amd64/mc --create-dirs -o $HOME/minio/mc
-    - chmod +x $HOME/minio/mc
-    - export PATH=$PATH:$HOME/minio/
+    - curl https://dl.min.io/client/mc/release/linux-amd64/mc --create-dirs -o /usr/local/bin/mc
+    - chmod +x /usr/local/bin/mc
+    - export PATH=$PATH:/usr/local/bin/
     - mc alias set dev-libs "$S3_ENDPOINT_DEV_LIBS" "$AWS_ACCESS_KEY_ID" "$AWS_SECRET_ACCESS_KEY"
     - mc cp --preserve public.tar "dev-libs/$S3_BUCKET_DEV_LIBS"
     - curl
