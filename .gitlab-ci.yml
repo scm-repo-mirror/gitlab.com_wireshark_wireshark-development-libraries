@@ -14,8 +14,8 @@ Build site:
     - curl https://dl.min.io/client/mc/release/linux-amd64/mc --create-dirs -o $HOME/minio/mc
     - chmod +x $HOME/minio/mc
     - export PATH=$PATH:$HOME/minio/
-    - mc alias set staging "$S3_ENDPOINT_DEV_LIBS" "$AWS_ACCESS_KEY_ID" "$AWS_SECRET_ACCESS_KEY"
-    - mc cp --preserve public.tar "staging/$S3_BUCKET_DEV_LIBS"
+    - mc alias set dev-libs "$S3_ENDPOINT_DEV_LIBS" "$AWS_ACCESS_KEY_ID" "$AWS_SECRET_ACCESS_KEY"
+    - mc cp --preserve public.tar "dev-libs/$S3_BUCKET_DEV_LIBS"
     - curl
       --silent
       --show-error
