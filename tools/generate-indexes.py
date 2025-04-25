@@ -26,7 +26,7 @@ IDX_FOOTER='''\
 </body></html>
 '''
 
-HASH_EXTENSIONS = ['.exe', '.tar.xz', '.zip']
+HASH_EXTENSIONS = ['.exe', '.xz', '.zip']
 HASH_NAMES = ['SHA256', 'SHA512']
 BUF_SIZE = 1 * 1024 * 1024
 
