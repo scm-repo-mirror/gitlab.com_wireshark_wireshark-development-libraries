@@ -19,6 +19,17 @@ Included libraries, versions, and licenses:
   * GLib2 2.84.1, LGPL-2.1-or-later  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: gnutls-bundle-3.8.9-1-macos-universal.tar.xz
+
+Description: GnuTLS library bundle
+Included libraries, versions, and licenses:
+  * GMP 6.3.0, LGPL-3.0-or-later, GPL-2.0-or-later
+  * Nettle 3.10.1, LGPL-3.0-or-later, GPL-2.0-or-later
+  * Libtasn1 4.20.0, LGPL-2.1-or-later  
+  * p11-kit 0.25.5, BSD-3-clause
+  * GnuTLS 3.8.9, LGPL-2.1-or-later
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: falcosecurity-libs-bundle-0.20.0-1-macos-universal.tar.xz
 
 Description: Falco libraries (libscap and libsinsp) bundle
