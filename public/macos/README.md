@@ -10,18 +10,25 @@ You can download and extract them by hand, but it's much easier to run `cmake` f
 The packages in this repository came from a number of locations and have been released under different licenses.
 Most of them were built using CI jobs defined at https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
 
+### Package: c-ares-1.34.5-macos-universal.tar.xz
+
+Location: http://c-ares.haxx.se/  
+Description: Asynchronous DNS resolver library.  
+License: MIT  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: glib-bundle-2.84.1-1-macos-universal.tar.xz
 
-Description: GLib library bundle
+Description: GLib library bundle  
 Included libraries, versions, and licenses:
   * Gettext 0.24.1 (provides intl, LGPL-2.1-or-later)
   * PCRE2 10.45, BSD
-  * GLib2 2.84.1, LGPL-2.1-or-later  
+  * GLib2 2.84.1, LGPL-2.1-or-later
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: gnutls-bundle-3.8.9-1-macos-universal.tar.xz
 
-Description: GnuTLS library bundle
+Description: GnuTLS library bundle  
 Included libraries, versions, and licenses:
   * GMP 6.3.0, LGPL-3.0-or-later, GPL-2.0-or-later
   * Nettle 3.10.1, LGPL-3.0-or-later, GPL-2.0-or-later
@@ -32,7 +39,7 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 ### Package: falcosecurity-libs-bundle-0.20.0-1-macos-universal.tar.xz
 
-Description: Falco libraries (libscap and libsinsp) bundle
+Description: Falco libraries (libscap and libsinsp) bundle  
 Included libraries, versions, and licenses:
   * uthash 1.9.8, BSD-1-Clause
   * JsonCpp 1.9.5, MIT
@@ -43,7 +50,7 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 ### Package: libgcrypt-bundle-1.11.0-1-macos-universal.tar.xz
 
-Description: GnuTLS library bundle
+Description: GnuTLS library bundle  
 Included libraries, versions, and licenses:
   * Libgpg-error 1.55.0, LGPL-2.1-or-later
   * Libgcrypt 1.11.0, LGPL-2.1-or-later
