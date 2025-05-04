@@ -1,8 +1,12 @@
 # Wireshark Development Libraries
 
-This repository contains various libraries required to [build Wireshark](https://wiki.wireshark.org/Development/Support_library_version_tracking).
-It currently contains Windows libraries, but libraries for other platforms and other assets might be added in the future.
+This repository contains various libraries required to [build Wireshark](https://wiki.wireshark.org/Development/Support_library_version_tracking) on Windows and macOS.
 
-It's currently published using GitLab Pages and is exposed to the internet at https://dev-libs.wireshark.org/.
+It's exposed to the internet at https://dev-libs.wireshark.org/.
 
-Many of the packages were built using https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
+Most of the packages were built using https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
+
+## macOS-specific notes
+
+macOS libraries are built as universal (x86_64 and Arm64) binaries.
+They are built with macOS 12.0 as a minimum target.
