@@ -15,6 +15,7 @@ Most of them were built using CI jobs defined at https://gitlab.com/wireshark/wi
 Location: http://c-ares.haxx.se/  
 Description: Asynchronous DNS resolver library.  
 License: MIT  
+Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: glib-bundle-2.84.1-1-macos-universal.tar.xz
@@ -24,6 +25,8 @@ Included libraries, versions, and licenses:
   * Gettext 0.24.1 (provides intl, LGPL-2.1-or-later)
   * PCRE2 10.45, BSD
   * GLib2 2.84.1, LGPL-2.1-or-later
+
+Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: gnutls-bundle-3.8.9-1-macos-universal.tar.xz
@@ -35,6 +38,8 @@ Included libraries, versions, and licenses:
   * Libtasn1 4.20.0, LGPL-2.1-or-later  
   * p11-kit 0.25.5, BSD-3-Clause
   * GnuTLS 3.8.9, LGPL-2.1-or-later
+
+Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: falcosecurity-libs-bundle-0.20.0-1-macos-universal.tar.xz
@@ -46,6 +51,8 @@ Included libraries, versions, and licenses:
   * oneTBB 2022.1.0, Apache-2.0
   * RE2 2022-06-01, BSD-3-Clause
   * Falco libs 0.20.0, Apache-2.0
+
+Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: libgcrypt-bundle-1.11.0-1-macos-universal.tar.xz
@@ -54,5 +61,14 @@ Description: GnuTLS library bundle
 Included libraries, versions, and licenses:
   * Libgpg-error 1.55.0, LGPL-2.1-or-later
   * Libgcrypt 1.11.0, LGPL-2.1-or-later
+
+Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
+
+Location: https://www.speex.org
+Description: Speex is an Open Source/Free Software patent-free audio compression format designed for speech.
+License: BSD
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
