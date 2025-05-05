@@ -65,6 +65,14 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: libssh-0.11.1-1-macos-universal.tar.xz
+
+Location: https://www.libssh.org  
+Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
+License: GNU LGPL  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
 
 Location: https://www.speex.org
