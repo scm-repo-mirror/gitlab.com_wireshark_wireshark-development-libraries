@@ -107,6 +107,23 @@ License: MIT
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: nghttp2-1.65.0-1-macos-universal.tar.xz
+
+Location: https://www.nghttp2.org  
+Description: nghttp2 is an implementation of HTTP/2 and its header compression algorithm HPACK in C  
+License: MIT  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
+### Package: nghttp3-1.9.0-1-macos-universal.tar.xz
+
+Location: https://github.com/ngtcp2/nghttp3  
+Description: nghttp3 is an implementation of RFC 9114 HTTP/3 mapping over QUIC and RFC 9204 QPACK in C  
+License: MIT  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
+
 ### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
 
 Location: https://www.speex.org
