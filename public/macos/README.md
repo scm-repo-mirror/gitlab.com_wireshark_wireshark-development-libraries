@@ -10,6 +10,14 @@ You can download and extract them by hand, but it's much easier to run `cmake` f
 The packages in this repository came from a number of locations and have been released under different licenses.
 Most of them were built using CI jobs defined at https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
 
+### Package: brotli-1.1.0-1-macos-universal.tar.xz
+
+Location: https://github.com/google/brotli  
+Description: Brotli is lossless compression algorithm  
+License: MIT  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: c-ares-1.34.5-macos-universal.tar.xz
 
 Location: http://c-ares.haxx.se/  
