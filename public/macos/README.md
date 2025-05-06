@@ -65,6 +65,14 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: libsmi-0.4.8-1-macos-universal.tar.xz
+
+Location: http://www.ibr.cs.tu-bs.de/projects/libsmi/  
+Description: a library that allows management applications to access SMI MIB module definitions.  
+License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: libssh-0.11.1-1-macos-universal.tar.xz
 
 Location: https://www.libssh.org  
