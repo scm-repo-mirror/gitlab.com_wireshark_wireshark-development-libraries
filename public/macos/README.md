@@ -83,6 +83,14 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: libmaxminddb-1.12.2-1-macos-universal.tar.xz
+
+Location: https://github.com/maxmind/libmaxminddb  
+Description: GeoIP2 geolocation and database lookup library.  
+License: Apache License 2.0  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: libsmi-0.4.8-1-macos-universal.tar.xz
 
 Location: http://www.ibr.cs.tu-bs.de/projects/libsmi/  
