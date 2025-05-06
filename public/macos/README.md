@@ -73,6 +73,14 @@ License: GNU LGPL
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: lua-5.4.7-1-macos-universal.tar.xz
+
+Location: https://github.com/Lekensteyn/lua-unicode  
+Description: The Lua scripting language.  
+License: MIT  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
 
 Location: https://www.speex.org
