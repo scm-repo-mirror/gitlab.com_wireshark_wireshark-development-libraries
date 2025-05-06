@@ -30,9 +30,9 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 Description: GLib library bundle  
 Included libraries, versions, and licenses:
-  * Gettext 0.24.1 (provides intl, LGPL-2.1-or-later)
-  * PCRE2 10.45, BSD
-  * GLib2 2.84.1, LGPL-2.1-or-later
+* Gettext 0.24.1 (provides intl, LGPL-2.1-or-later)
+* PCRE2 10.45, BSD
+* GLib2 2.84.1, LGPL-2.1-or-later
 
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
@@ -41,11 +41,11 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 Description: GnuTLS library bundle  
 Included libraries, versions, and licenses:
-  * GMP 6.3.0, LGPL-3.0-or-later, GPL-2.0-or-later
-  * Nettle 3.10.1, LGPL-3.0-or-later, GPL-2.0-or-later
-  * Libtasn1 4.20.0, LGPL-2.1-or-later  
-  * p11-kit 0.25.5, BSD-3-Clause
-  * GnuTLS 3.8.9, LGPL-2.1-or-later
+* GMP 6.3.0, LGPL-3.0-or-later, GPL-2.0-or-later
+* Nettle 3.10.1, LGPL-3.0-or-later, GPL-2.0-or-later
+* Libtasn1 4.20.0, LGPL-2.1-or-later  
+* p11-kit 0.25.5, BSD-3-Clause
+* GnuTLS 3.8.9, LGPL-2.1-or-later
 
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
@@ -54,21 +54,31 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 Description: Falco libraries (libscap and libsinsp) bundle  
 Included libraries, versions, and licenses:
-  * uthash 1.9.8, BSD-1-Clause
-  * JsonCpp 1.9.5, MIT
-  * oneTBB 2022.1.0, Apache-2.0
-  * RE2 2022-06-01, BSD-3-Clause
-  * Falco libs 0.20.0, Apache-2.0
+* uthash 1.9.8, BSD-1-Clause
+* JsonCpp 1.9.5, MIT
+* oneTBB 2022.1.0, Apache-2.0
+* RE2 2022-06-01, BSD-3-Clause
+* Falco libs 0.20.0, Apache-2.0
 
 Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
+### Package: falcosecurity-plugins-2025-05-06-1-macos-universal.tar.xz
+
+Location: https://github.com/falcosecurity/plugins  
+Description: Data source plugins for Falco libs
+Included libraries, versions, and licenses:
+* cloudtrail 9920d35, Apache-2.0
+* gcpaudit 9920d35, Apache-2.0
+
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: libgcrypt-bundle-1.11.0-1-macos-universal.tar.xz
 
 Description: GnuTLS library bundle  
 Included libraries, versions, and licenses:
-  * Libgpg-error 1.55.0, LGPL-2.1-or-later
-  * Libgcrypt 1.11.0, LGPL-2.1-or-later
+* Libgpg-error 1.55.0, LGPL-2.1-or-later
+* Libgcrypt 1.11.0, LGPL-2.1-or-later
 
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
