@@ -107,6 +107,14 @@ License: GNU LGPL
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package:lz4-1.10.0-1-macos-universal.tar.xz packages/lz4
+
+Location: https://lz4.github.io/lz4  
+Description: LZ4 is lossless compression algorithm  
+License: BSD  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: lua-5.4.7-1-macos-universal.tar.xz
 
 Location: https://github.com/Lekensteyn/lua-unicode  
@@ -139,6 +147,13 @@ License: MIT
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: snappy-1.2.2-1-macos-universal.tar.xz
+
+Location: https://google.github.io/snappy  
+Description: Snappy is a compression/decompression library  
+License: BSD  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
 ### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
 
