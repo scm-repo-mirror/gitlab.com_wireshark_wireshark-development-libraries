@@ -115,6 +115,14 @@ License: MIT
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: minizip-ng-4.0.10-1-macos-universal.tar.xz
+
+Location: https://github.com/zlib-ng/minizip-ng  
+Description: minizip is a zip manipulation library written in C  
+License: Zlib  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+
 ### Package: nghttp2-1.65.0-1-macos-universal.tar.xz
 
 Location: https://www.nghttp2.org  
@@ -137,5 +145,21 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 Location: https://www.speex.org
 Description: Speex is an Open Source/Free Software patent-free audio compression format designed for speech.
 License: BSD
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: zlib-ng-2.2.4-1-macos-universal.tar.xz
+
+Location: https://github.com/microsoft/vcpkg/tree/master/ports/zstd  
+Description: zlib data compression library for the next generation systems  
+License: Zlib  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: zstd-1.5.7-1-macos-universal.tar.xz
+
+Location: https://github.com/microsoft/vcpkg/tree/master/ports/zstd  
+Description: Zstandard is a real-time compression algorithm, providing high compression ratios.  
+License: BSD  
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
