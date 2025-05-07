@@ -10,13 +10,21 @@ You can download and extract them by hand, but it's much easier to run `cmake` f
 The packages in this repository came from a number of locations and have been released under different licenses.
 Most of them were built using CI jobs defined at https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
 
+### Package: bcg729-1.1.1-1-macos-universal.tar.xz
+
+Location: http://www.belledonne-communications.com/bcg729.html  
+Description: bcg729 is a G.729A decoder / encoder  
+License: GNU GPLv2  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: brotli-1.1.0-1-macos-universal.tar.xz
 
 Location: https://github.com/google/brotli  
 Description: Brotli is lossless compression algorithm  
 License: MIT  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: c-ares-1.34.5-macos-universal.tar.xz
 
@@ -24,7 +32,7 @@ Location: http://c-ares.haxx.se/
 Description: Asynchronous DNS resolver library.  
 License: MIT  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: glib-bundle-2.84.1-1-macos-universal.tar.xz
 
@@ -35,7 +43,7 @@ Included libraries, versions, and licenses:
 * GLib2 2.84.1, LGPL-2.1-or-later
 
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: gnutls-bundle-3.8.9-1-macos-universal.tar.xz
 
@@ -48,7 +56,7 @@ Included libraries, versions, and licenses:
 * GnuTLS 3.8.9, LGPL-2.1-or-later
 
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: falcosecurity-libs-bundle-0.20.0-1-macos-universal.tar.xz
 
@@ -61,7 +69,7 @@ Included libraries, versions, and licenses:
 * Falco libs 0.20.0, Apache-2.0
 
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: falcosecurity-plugins-2025-05-07-1-macos-universal.tar.xz
 
@@ -71,7 +79,7 @@ Included libraries, versions, and licenses:
 * cloudtrail 9920d35, Apache-2.0
 * gcpaudit 9920d35, Apache-2.0
 
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: libgcrypt-bundle-1.11.0-1-macos-universal.tar.xz
 
@@ -81,7 +89,15 @@ Included libraries, versions, and licenses:
 * Libgcrypt 1.11.0, LGPL-2.1-or-later
 
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: libilbc-2.0.2-1-macos-universal.tar.xz
+
+Location: https://github.com/ShiftMediaProject/libilbc/releases  
+Description: iLBC decoder / encoder  
+License: BSD  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: libmaxminddb-1.12.2-1-macos-universal.tar.xz
 
@@ -89,7 +105,7 @@ Location: https://github.com/maxmind/libmaxminddb
 Description: GeoIP2 geolocation and database lookup library.  
 License: Apache License 2.0  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: libsmi-0.4.8-1-macos-universal.tar.xz
 
@@ -97,7 +113,7 @@ Location: http://www.ibr.cs.tu-bs.de/projects/libsmi/
 Description: a library that allows management applications to access SMI MIB module definitions.  
 License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: libssh-0.11.1-1-macos-universal.tar.xz
 
@@ -105,7 +121,7 @@ Location: https://www.libssh.org
 Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
 License: GNU LGPL  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package:lz4-1.10.0-1-macos-universal.tar.xz packages/lz4
 
@@ -113,7 +129,7 @@ Location: https://lz4.github.io/lz4
 Description: LZ4 is lossless compression algorithm  
 License: BSD  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: lua-5.4.7-1-macos-universal.tar.xz
 
@@ -121,7 +137,7 @@ Location: https://github.com/Lekensteyn/lua-unicode
 Description: The Lua scripting language.  
 License: MIT  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: minizip-ng-4.0.10-1-macos-universal.tar.xz
 
@@ -129,7 +145,7 @@ Location: https://github.com/zlib-ng/minizip-ng
 Description: minizip is a zip manipulation library written in C  
 License: Zlib  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: nghttp2-1.65.0-1-macos-universal.tar.xz
 
@@ -137,7 +153,7 @@ Location: https://www.nghttp2.org
 Description: nghttp2 is an implementation of HTTP/2 and its header compression algorithm HPACK in C  
 License: MIT  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: nghttp3-1.9.0-1-macos-universal.tar.xz
 
@@ -145,7 +161,7 @@ Location: https://github.com/ngtcp2/nghttp3
 Description: nghttp3 is an implementation of RFC 9114 HTTP/3 mapping over QUIC and RFC 9204 QPACK in C  
 License: MIT  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: snappy-1.2.2-1-macos-universal.tar.xz
 
@@ -153,7 +169,7 @@ Location: https://google.github.io/snappy
 Description: Snappy is a compression/decompression library  
 License: BSD  
 Target: macOS 12.0  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
 ### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
 
