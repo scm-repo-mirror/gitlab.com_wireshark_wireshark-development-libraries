@@ -168,6 +168,14 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: opus-1.3.1-3-win64ws.zip
+
+Location: https://github.com/microsoft/vcpkg/tree/master/ports/opus  
+Description: Opus is a codec for interactive speech and audio transmission over the Internet.  
+License: BSD  
+CRT: Universal CRT  
+Local changes: None  
+
 ### Package: opencore-amr-0.1.6-1-arm64-mingw-dynamic-ws.zip, opencore-amr-0.1.6-1-x64-mingw-dynamic-ws.zip
 
 Location: https://packages.msys2.org/base/mingw-w64-opencore-amr  
@@ -266,14 +274,6 @@ Description: Zstandard is a real-time compression algorithm, providing high comp
 License: BSD  
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark  
-
-### Package: opus-1.3.1-3-win64ws.zip
-
-Location: https://github.com/microsoft/vcpkg/tree/master/ports/opus  
-Description: Opus is a codec for interactive speech and audio transmission over the Internet.  
-License: BSD  
-CRT: Universal CRT  
-Local changes: None  
 
 ### Package: speexdsp-1.21.1-1-win64ws.zip
 

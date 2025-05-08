@@ -163,6 +163,30 @@ License: MIT
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
+### Package: opus-1.5.2-1-macos-universal.tar.xz
+
+Location: https://github.com/microsoft/vcpkg/tree/master/ports/opus  
+Description: Opus is a codec for interactive speech and audio transmission over the Internet.  
+License: BSD  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: opencore-amr-0.1.6-1-macos-universal.tar.xz
+
+Location: https://sourceforge.net/projects/opencore-amr/
+Description: OpenCORE AMR codecs
+License: GNU LGPL and GPL  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: sbc-2.1-1-macos-universal.tar.xz
+
+Location: https://www.kernel.org/pub/linux/bluetooth  
+Description: SBC is a digital audio encoder and decoder used to transfer data to Bluetooth audio output devices like headphones or loudspeakers  
+License: GNU GPLv2  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: snappy-1.2.2-1-macos-universal.tar.xz
 
 Location: https://google.github.io/snappy  
@@ -170,6 +194,14 @@ Description: Snappy is a compression/decompression library
 License: BSD  
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: spandsp-0.0.6-1-macos-universal.tar.xz
+
+Location: http://www.soft-switch.org/  
+Description: SpanDSP is a library of DSP functions for telephony  
+License: GNU LGPLv2.1  
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts. Removed FAX related files to decrease library size. See README.Wireshark file for more details.
 
 ### Package: speexdsp-1.21.1-1-macos-universal.tar.xz
 
