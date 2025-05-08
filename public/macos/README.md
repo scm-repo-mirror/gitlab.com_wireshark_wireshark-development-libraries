@@ -38,7 +38,8 @@ Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-script
 
 Description: GLib library bundle  
 Included libraries, versions, and licenses:
-* Gettext 0.24.1 (provides intl, LGPL-2.1-or-later)
+* Libxml 2.14.2, MIT
+* Gettext 0.25 (provides intl, LGPL-2.1-or-later)
 * PCRE2 10.45, BSD
 * GLib2 2.84.1, LGPL-2.1-or-later
 
