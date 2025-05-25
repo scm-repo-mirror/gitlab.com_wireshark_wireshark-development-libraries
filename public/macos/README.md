@@ -10,6 +10,13 @@ You can download and extract them by hand, but it's much easier to run `cmake` f
 The packages in this repository came from a number of locations and have been released under different licenses.
 Most of them were built using CI jobs defined at https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
 
+### Package: asciidoctor-bundle-2.0.23-1-macos-x86_64.tar.xz
+
+Location: https://asciidoctor.org/  
+Description: Asciidoctor, Asciidoctor PDF, and Asciidoctor EPUB3 bundle  
+Target: macOS 12.0 x86_64  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: bcg729-1.1.1-1-macos-universal.tar.xz
 
 Location: http://www.belledonne-communications.com/bcg729.html  
