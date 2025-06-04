@@ -56,7 +56,7 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: falcosecurity-libs-0.18.1-1-arm64-ws.zip, falcosecurity-libs-0.18.1-1-x64-ws.zip
+### Package: falcosecurity-libs-0.21.0-1-arm64-ws.7z, falcosecurity-libs-0.21.0-1-x64-ws.7z
 
 Location: https://github.com/falcosecurity/libs  
 Description: System call capture and inspection  
@@ -64,7 +64,7 @@ License: Apache 2.0
 CRT: Universal CRT  
 Local Change: Compiled using Visual Studio 2022  
 
-### Package: falcosecurity-plugins-2024-07-30-2-arm64-ws.zip falcosecurity-plugins-2024-07-30-2-x64-ws.zip
+### Package: falcosecurity-plugins-2025-06-03-1-arm64-ws.7z falcosecurity-plugins-2025-06-03-1-x64-ws.7z
 
 Location: https://github.com/falcosecurity/plugins  
 Description: Data source plugins for Falco libs
