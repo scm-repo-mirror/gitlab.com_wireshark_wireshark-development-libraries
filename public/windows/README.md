@@ -87,13 +87,13 @@ Licence: MIT
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libgcrypt-1.10.2-2-arm64-mingw-dynamic-ws.zip, libgcrypt-1.10.2-2-x64-mingw-dynamic-ws.zip
+### Package: libgcrypt-bundle-1.11.1-1-arm64-mingw-dynamic-ws.zip, libgcrypt-bundle-1.11.1-1-x64-mingw-dynamic-ws.zip
 
-Location: https://packages.msys2.org/base/mingw-w64-libgcrypt  
-Description: Libgcrypt encryption library plus libgpg-error.  
-License: GNU LGPL and GPL  
-CRT: MSVCRT.DLL  
-Local changes: The package was created from MSYS2 packages as described in README.Wireshark.  
+Location: https://packages.msys2.org/base/mingw-w64-libgcrypt
+Description: Libgcrypt encryption library plus libgpg-error.
+License: GNU LGPL and GPL
+CRT: Universal CRT
+Local changes: The package was created from MSYS2 packages as described in README.Wireshark.
 
 ### Package: libilbc-2.0.2-4-*-windows-ws.zip
 
