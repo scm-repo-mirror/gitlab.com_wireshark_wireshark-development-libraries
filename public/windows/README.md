@@ -47,7 +47,7 @@ License: MIT
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: c-ares-1.27.0-1-arm64-windows-ws.zip, c-ares-1.27.0-1-x64-windows-ws.zip
+### Package: c-ares-1.34.4-arm64-windows-ws.zip, c-ares-1.34.4-x64-windows-ws.zip
 
 Location: http://c-ares.haxx.se/  
 Description: Asynchronous DNS resolver library.  
@@ -71,7 +71,7 @@ License: Apache 2.0
 CRT: Universal CRT  
 Local Change: Compiled using go and LLVM+MinGW
 
-### Package: gnutls-3.8.4-2-arm64-mingw-dynamic-ws.zip, gnutls-3.8.4-2-x64-mingw-dynamic-ws.zip
+### Package: gnutls-3.8.9-1-arm64-mingw-dynamic-ws.zip, gnutls-3.8.9-1-x64-mingw-dynamic-ws.zip
 
 Location: https://gnutls.org/
 Description: GnuTLS built with MSYS2 dependencies including gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
@@ -87,7 +87,7 @@ Licence: MIT
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libgcrypt-1.10.2-2-win64ws.zip
+### Package: libgcrypt-1.10.2-2-arm64-mingw-dynamic-ws.zip, libgcrypt-1.10.2-2-x64-mingw-dynamic-ws.zip
 
 Location: https://packages.msys2.org/base/mingw-w64-libgcrypt  
 Description: Libgcrypt encryption library plus libgpg-error.  
@@ -119,7 +119,7 @@ License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libssh-0.10.6plus-1-*-mingw-dynamic-ws.zip
+### Package: libssh-0.11.1-1-*-mingw-dynamic-ws.zip
 
 Location: https://www.libssh.org  
 Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
@@ -143,7 +143,7 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Compiled using Visual Studio as described in README.Wireshark  
 
-### Package: lz4-1.9.3-1-win64ws.zip
+### Package: lz4-1.10.0-1-arm64-window-ws.zip, lz4-1.10.0-1-x64-windows-ws.zip
 
 Location: https://lz4.github.io/lz4  
 Description: LZ4 is lossless compression algorithm  
@@ -151,7 +151,23 @@ License: BSD
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: nghttp2-1.61.0-1-arm64-windows-ws.zip, nghttp2-1.61.0-1-x64-windows-ws.zip
+### Package: minizip-1.3-1-arm64-windows-ws.zip, minizip-1.3-1-x64-windows-ws.zip
+
+Location: https://github.com/madler/zlib
+Description: minizip is a zip manipulation library written in C
+License: zlib/libpng
+CRT: Universal CRT
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: minizip-ng-4.0.7-1-arm64-windows-ws.zip, minizip-4.0.7-1-x64-windows-ws.zip
+
+Location: https://github.com/zlib-ng/minizip-ng
+Description: Fork of the popular zip manipulation library found in the zlib distribution.
+License: zlib/libpng
+CRT: Universal CRT
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
+### Package: nghttp2-1.65.0-arm64-windows-ws.zip, nghttp2-1.65.0-x64-windows-ws.zip
 
 Location: https://www.nghttp2.org  
 Description: nghttp2 is an implementation of HTTP/2 and its header compression algorithm HPACK in C  
@@ -159,21 +175,13 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: nghttp3-1.0.0-1-arm64-windows-ws.zip, nghttp3-1.0.0-1-x64-windows-ws.zip
+### Package: nghttp3-1.8.0-arm64-windows-ws.zip, nghttp3-1.8.0-x64-windows-ws.zip
 
 Location: https://github.com/ngtcp2/nghttp3  
 Description: nghttp3 is an implementation of RFC 9114 HTTP/3 mapping over QUIC and RFC 9204 QPACK in C  
 License: MIT  
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
-
-### Package: opus-1.3.1-3-win64ws.zip
-
-Location: https://github.com/microsoft/vcpkg/tree/master/ports/opus  
-Description: Opus is a codec for interactive speech and audio transmission over the Internet.  
-License: BSD  
-CRT: Universal CRT  
-Local changes: None  
 
 ### Package: opencore-amr-0.1.6-1-arm64-mingw-dynamic-ws.zip, opencore-amr-0.1.6-1-x64-mingw-dynamic-ws.zip
 
@@ -182,6 +190,14 @@ Description: OpenCORE AMR codecs
 License: GNU LGPL and GPL  
 CRT: MSVCRT.DLL  
 Local changes: The package was created from MSYS2 packages as described in README.Wireshark.  
+
+### Package: opus-1.5.1-1-arm64-windows-ws.zip, opus-1.5.1-1-x64-windows-ws.zip
+
+Location: https://github.com/microsoft/vcpkg/tree/master/ports/opus
+Description: Opus is a codec for interactive speech and audio transmission over the Internet.
+License: BSD
+CRT: Universal CRT
+Local changes: None
 
 ### Package: pcre2-10.40-1-win64ws.zip
 
@@ -199,7 +215,7 @@ License: GNU GPLv2
 CRT: Universal CRT  
 Local changes: None  
 
-### Package: snappy-1.1.9-1-win64ws.zip
+### Package: snappy-1.2.1-1-*-windows-ws.zip
 
 Location: https://google.github.io/snappy  
 Description: Snappy is a compression/decompression library  
@@ -215,6 +231,14 @@ License: GNU LGPLv2.1
 CRT: Universal CRT  
 Local changes: Removed FAX related files to decrease library size. See README.Wireshark file in archive for details  
 
+### Package: speexdsp-1.21.1-1-win64ws.zip
+
+Location: https://www.speex.org
+Description: Speex is an Open Source/Free Software patent-free audio compression format designed for speech.
+License: BSD
+CRT: Universal CRT
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: AirPcap_Devpack_4_1_0_1622.zip
 
 Location: http://www.cacetech.com/  
@@ -223,21 +247,7 @@ License: BSD
 CRT: MSVCRT.DLL  
 Local changes: None.  
 
-### Packages: user-guide-gdf2fcdf.zip
-
-Location: https://www.wireshark.org/docs/  
-Description: Wireshark User's Guide in Microsoft's "Compressed HTML Help" format  
-License: GPL  
-Local Change: None.  
-
-### Package: FindProc.zip
-
-Location: http://nsis.sourceforge.net/Find_Process_By_Name  
-Description: NSIS plugin to determine if a given executable (name) is running. Used by PortableApps distribution.  
-License:  FindProc (http://nsis.sourceforge.net/Find_Process_By_Name#Copyright)  
-Local Change: None  
-
-### Package: npcap-1.78.exe
+### Package: npcap-1.82.exe
 
 Location: https://nmap.org/npcap/  
 Description: Windows packet capture driver  
@@ -258,26 +268,17 @@ Description: Windows software update library
 License: MIT  
 Local changes: Built without OpenSSL.
 
-### Package: minizip-1.3-1-arm64-windows-ws.zip, minizip-1.3-1-x64-windows-ws.zip
+### Package: zlib-ng-2.2.3-1-arm64-windows-ws.zip, zlib-ng-2.2.3-1-x64-windows-ws.zip
+Location: https://github.com/zlib-ng/zlib-ng
+Description: zlib replacement with optimizations for "next generation" systems.
+License: zlib/libpng
+CRT: Universal CRT
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-Location: https://github.com/madler/zlib  
-Description: minizip is a zip manipulation library written in C  
-License: zlib license  
-CRT: Universal CRT  
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
-
-### Package: zstd-1.5.2-1-win64ws.zip
+### Package: zstd-1.5.7-arm64-windows-ws.zip, zstd-1.5.7-x64-windows-ws.zip
 
 Location: https://github.com/microsoft/vcpkg/tree/master/ports/zstd  
 Description: Zstandard is a real-time compression algorithm, providing high compression ratios.  
 License: BSD  
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark  
-
-### Package: speexdsp-1.21.1-1-win64ws.zip
-
-Location: https://www.speex.org
-Description: Speex is an Open Source/Free Software patent-free audio compression format designed for speech.
-License: BSD
-CRT: Universal CRT
-Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
