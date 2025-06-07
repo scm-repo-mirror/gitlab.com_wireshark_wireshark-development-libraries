@@ -159,7 +159,7 @@ License: zlib/libpng
 CRT: Universal CRT
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: minizip-ng-4.0.7-1-arm64-windows-ws.zip, minizip-4.0.7-1-x64-windows-ws.zip
+### Package: minizip-ng-4.0.9-arm64-windows-ws.zip, minizip-4.0.9-x64-windows-ws.zip
 
 Location: https://github.com/zlib-ng/minizip-ng
 Description: Fork of the popular zip manipulation library found in the zlib distribution.
