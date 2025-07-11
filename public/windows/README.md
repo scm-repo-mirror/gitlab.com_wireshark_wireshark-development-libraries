@@ -269,6 +269,13 @@ Description: Windows software update library
 License: MIT  
 Local changes: Built without OpenSSL.
 
+### Package: xxhash-0.8.3-1-arm64-windows-ws.zip, xxhash-0.8.3-1-x64-windows-ws.zip
+Location: https://github.com/Cyan4973/xxHash
+Description: xxHash - Extremely fast hash algorithm.
+License: BSD 2-Clause License
+CRT: Universal CRT
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: zlib-ng-2.2.3-1-arm64-windows-ws.zip, zlib-ng-2.2.3-1-x64-windows-ws.zip
 Location: https://github.com/zlib-ng/zlib-ng
 Description: zlib replacement with optimizations for "next generation" systems.
