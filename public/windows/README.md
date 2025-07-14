@@ -72,7 +72,7 @@ Included libraries, versions, and licenses:
 * gcpaudit 4c35a977921cb649b518a8682e06c0c41ea4b68c, Apache-2.0
 Local Change: Compiled using go and LLVM+MinGW
 
-### Package: gnutls-3.8.9-1-arm64-mingw-dynamic-ws.zip, gnutls-3.8.9-1-x64-mingw-dynamic-ws.zip
+### Package: gnutls-3.8.10-1-arm64-mingw-dynamic-ws.7z, gnutls-3.8.10-1-x64-mingw-dynamic-ws.7z
 
 Location: https://gnutls.org/
 Description: GnuTLS built with MSYS2 dependencies including gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
