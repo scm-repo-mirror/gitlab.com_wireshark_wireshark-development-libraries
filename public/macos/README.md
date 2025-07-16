@@ -219,6 +219,13 @@ License: BSD
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
+### Package: xxhash-0.8.3-1-macos-universal.tar.xz
+Location: https://github.com/Cyan4973/xxHash
+Description: xxHash - Extremely fast hash algorithm.
+License: BSD 2-Clause
+Target: macOS 12.0  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: zlib-ng-2.2.4-1-macos-universal.tar.xz
 
 Location: https://github.com/microsoft/vcpkg/tree/master/ports/zstd  
