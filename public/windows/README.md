@@ -31,6 +31,12 @@ Included libraries, versions, and licenses:
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
+### Package: asciidoctor-bundle-2.0.23-1-x64-windows-ws.7z
+
+Location: https://asciidoctor.org/  
+Description: Asciidoctor, Asciidoctor PDF, and Asciidoctor EPUB3 bundle  
+Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
+
 ### Package: bcg729-1.1.1-1-win64ws.zip
 
 Location: http://www.belledonne-communications.com/bcg729.html  
