@@ -69,13 +69,14 @@ License: Apache 2.0
 CRT: Universal CRT  
 Local Change: Compiled using Visual Studio 2022  
 
-### Package: falcosecurity-plugins-2025-06-11-1-arm64-ws.7z falcosecurity-plugins-2025-06-11-1-x64-ws.7z
+### Package: falcosecurity-plugins-2025-08-20-1-arm64-ws.7z falcosecurity-plugins-2025-08-20-1-x64-ws.7z
 
 Location: https://github.com/falcosecurity/plugins  
 Description: Data source plugins for Falco libs
 Included libraries, versions, and licenses:
-* cloudtrail 4c35a977921cb649b518a8682e06c0c41ea4b68c, Apache-2.0
-* gcpaudit 4c35a977921cb649b518a8682e06c0c41ea4b68c, Apache-2.0
+* cloudtrail d9ccd92136df7f9e5e3b73470496048e7489555a, Apache-2.0
+* gcpaudit d9ccd92136df7f9e5e3b73470496048e7489555a, Apache-2.0
+* k8saudit d9ccd92136df7f9e5e3b73470496048e7489555a, Apache-2.0
 Local Change: Compiled using go and LLVM+MinGW
 
 ### Package: gnutls-3.8.10-1-arm64-mingw-dynamic-ws.7z, gnutls-3.8.10-1-x64-mingw-dynamic-ws.7z

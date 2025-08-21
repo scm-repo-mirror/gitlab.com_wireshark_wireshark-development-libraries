@@ -79,7 +79,7 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: falcosecurity-plugins-2025-06-11-1-macos-universal.tar.xz
+### Package: falcosecurity-plugins-2025-08-20-1-macos-universal.tar.xz
 
 Location: https://github.com/falcosecurity/plugins  
 Description: Data source plugins for Falco libs
