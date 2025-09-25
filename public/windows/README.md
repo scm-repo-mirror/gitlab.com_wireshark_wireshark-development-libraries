@@ -95,7 +95,7 @@ Licence: MIT
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libgcrypt-bundle-1.11.1-1-arm64-mingw-dynamic-ws.zip, libgcrypt-bundle-1.11.1-1-x64-mingw-dynamic-ws.zip
+### Package: libgcrypt-bundle-1.11.2-1-arm64-mingw-dynamic-ws.zip, libgcrypt-bundle-1.11.2-1-x64-mingw-dynamic-ws.zip
 
 Location: https://packages.msys2.org/base/mingw-w64-libgcrypt
 Description: Libgcrypt encryption library plus libgpg-error.

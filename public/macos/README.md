@@ -90,12 +90,12 @@ Included libraries, versions, and licenses:
 
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: libgcrypt-bundle-1.11.0-1-macos-universal.tar.xz
+### Package: libgcrypt-bundle-1.11.2-1-macos-universal.tar.xz
 
 Description: GnuTLS library bundle  
 Included libraries, versions, and licenses:
 * Libgpg-error 1.55.0, LGPL-2.1-or-later
-* Libgcrypt 1.11.0, LGPL-2.1-or-later
+* Libgcrypt 1.11.2, LGPL-2.1-or-later
 
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
