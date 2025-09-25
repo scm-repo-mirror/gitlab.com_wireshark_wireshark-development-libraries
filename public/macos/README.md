@@ -124,7 +124,7 @@ License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: libssh-0.11.2-1-macos-universal.tar.xz
+### Package: libssh-0.11.3-1-macos-universal.tar.xz
 
 Location: https://www.libssh.org  
 Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
