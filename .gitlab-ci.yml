@@ -12,12 +12,11 @@ Build site:
     - umask 0022
     - git restore-mtime --commit-time
     - ./tools/generate-indexes.py
-    - tar --create --preserve-permissions --file public.tar public
     - curl https://dl.min.io/client/mc/release/linux-amd64/mc --create-dirs -o /usr/local/bin/mc
     - chmod +x /usr/local/bin/mc
     - export PATH=$PATH:/usr/local/bin/
     - mc alias set dev-libs "$S3_ENDPOINT_DEV_LIBS" "$AWS_ACCESS_KEY_ID" "$AWS_SECRET_ACCESS_KEY"
-    - mc cp --preserve public.tar "dev-libs/$S3_BUCKET_DEV_LIBS"
+    - mc mirror --preserve --overwrite --remove public "dev-libs/$S3_BUCKET_DEV_LIBS/public"
     - curl
       --silent
       --show-error
