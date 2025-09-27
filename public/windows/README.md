@@ -199,7 +199,7 @@ License: GNU LGPL and GPL
 CRT: MSVCRT.DLL  
 Local changes: The package was created from MSYS2 packages as described in README.Wireshark.  
 
-### Package: opus-1.5.1-1-arm64-windows-ws.zip, opus-1.5.1-1-x64-windows-ws.zip
+### Package: opus-1.5.2-1-arm64-windows-ws.zip, opus-1.5.2-1-x64-windows-ws.zip
 
 Location: https://github.com/microsoft/vcpkg/tree/master/ports/opus
 Description: Opus is a codec for interactive speech and audio transmission over the Internet.
