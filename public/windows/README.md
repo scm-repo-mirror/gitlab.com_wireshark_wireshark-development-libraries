@@ -87,10 +87,10 @@ License: GNU LGPL
 CRT: Universal CRT  
 Local changes: [Compiled using MSYS2](https://gitlab.com/wireshark/wireshark-vcpkg-scripts/-/blob/main/gnutls/gitlab-ci.yml)  
 
-### Package: krb5-1.21.3-1-arm64-windows-ws.zip, krb5-1.21.3-1-x64-windows-ws.zip
+### Package: krb5-1.22.1-1-arm64-windows-ws.zip, krb5-1.22.1-1-x64-windows-ws.zip
 
 Location: https://web.mit.edu/kerberos/  
-Decription: Kerberos 1.21.3 built using Visual C++ 2022  
+Decription: Kerberos 1.22.1 built using Visual C++ 2022  
 Licence: MIT  
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
