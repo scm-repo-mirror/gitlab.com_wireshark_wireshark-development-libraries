@@ -53,7 +53,7 @@ License: MIT
 CRT: Universal CRT  
 Local Change: Compiled using vcpkg and Visual Studio 2019  
 
-### Package: c-ares-1.34.4-arm64-windows-ws.zip, c-ares-1.34.4-x64-windows-ws.zip
+### Package: c-ares-1.34.5-arm64-windows-ws.zip, c-ares-1.34.5-x64-windows-ws.zip
 
 Location: http://c-ares.haxx.se/  
 Description: Asynchronous DNS resolver library.  
