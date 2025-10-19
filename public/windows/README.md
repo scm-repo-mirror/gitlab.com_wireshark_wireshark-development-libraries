@@ -79,7 +79,7 @@ Included libraries, versions, and licenses:
 * k8saudit 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
 Local Change: Compiled using go and LLVM+MinGW
 
-### Package: gnutls-3.8.10-1-arm64-mingw-dynamic-ws.7z, gnutls-3.8.10-1-x64-mingw-dynamic-ws.7z
+### Package: gnutls-3.8.10-2-arm64-mingw-dynamic-ws.7z, gnutls-3.8.10-2-x64-mingw-dynamic-ws.7z
 
 Location: https://gnutls.org/
 Description: GnuTLS built with MSYS2 dependencies including gmp, nettle, p11-kit, libffi, libtasn1 and winpthreads.  
