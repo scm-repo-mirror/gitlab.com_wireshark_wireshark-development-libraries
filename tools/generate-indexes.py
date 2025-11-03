@@ -6,6 +6,7 @@
 
 import hashlib
 import os
+import re
 
 from string import Template
 
@@ -30,6 +31,9 @@ HASH_EXTENSIONS = ['.7z', '.exe', '.xz', '.zip']
 HASH_NAMES = ['SHA256', 'SHA512']
 BUF_SIZE = 1 * 1024 * 1024
 
+def version_pad(m):
+    return m.group(0).zfill(4)
+
 def index_dir(sys_path, rel_path=None):
     if not rel_path:
         rel_path = '.'
@@ -44,7 +48,7 @@ def index_dir(sys_path, rel_path=None):
         entries = list(dir_it)
 
     entries = [e for e in entries if e.name != 'index.html']
-    entries.sort(key=lambda x: x.name)
+    entries.sort(key=lambda x: re.sub('(\d+)', version_pad, x.name))
     # Directories first, files in reverse order
     dir_entries = [e for e in entries if e.is_dir()]
     file_entries = [e for e in entries if not e.is_dir()]
