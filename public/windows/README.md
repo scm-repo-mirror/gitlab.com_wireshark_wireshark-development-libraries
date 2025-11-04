@@ -45,13 +45,13 @@ License: GNU GPLv2
 CRT: MSVCRT.DLL  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: brotli-1.0.9-1-win64ws.zip
+### Package: brotli-1.2.0-1-win64ws.zip
 
 Location: https://github.com/google/brotli  
 Description: Brotli is lossless compression algorithm  
 License: MIT  
 CRT: Universal CRT  
-Local Change: Compiled using vcpkg and Visual Studio 2019  
+Local Change: Compiled using vcpkg and Visual Studio 2022  
 
 ### Package: c-ares-1.34.5-arm64-windows-ws.zip, c-ares-1.34.5-x64-windows-ws.zip
 

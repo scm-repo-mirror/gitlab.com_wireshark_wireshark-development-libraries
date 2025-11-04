@@ -25,7 +25,7 @@ License: GNU GPLv2
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: brotli-1.1.0-1-macos-universal.tar.xz
+### Package: brotli-1.2.0-1-macos-universal.tar.xz
 
 Location: https://github.com/google/brotli  
 Description: Brotli is lossless compression algorithm  
