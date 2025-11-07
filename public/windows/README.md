@@ -269,7 +269,7 @@ Description: Windows USB packet capture driver
 License: GPLv2 for USBPcapDriver and BSD 2-Clause for USBPcapCMD  
 Local changes: None  
 
-### Package: WinSparkle-0.8.0-4-gb320893.zip
+### Package: WinSparkle-0.9.2-1-arm64-windows-ws.7z, WinSparkle-0.9.2-1-x64-windows-ws.7z
 
 Location: http://www.winsparkle.org/  
 Description: Windows software update library  
