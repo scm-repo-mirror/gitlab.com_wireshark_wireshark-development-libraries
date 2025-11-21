@@ -14,17 +14,17 @@ The packages in this repository came from a number of locations and have
 been released under different licenses. Most of them were built using CI
 jobs defined at https://gitlab.com/wireshark/wireshark-vcpkg-scripts.
 
-### Package: vcpkg-export-2025.04.09-arm64-windows-ws.zip / vcpkg-export-2025.04.09-x64-windows-ws.zip
+### Package: vcpkg-export-2025.07.25-arm64-windows-ws.zip / vcpkg-export-2025.07.25-x64-windows-ws.zip
 
 Location: https://github.com/Microsoft/vcpkg  
 Description: Windows library bundle created using `vcpkg export`  
 Included libraries, versions, and licenses:
-  * Dirent 1.24, MIT
+  * Dirent 1.26, MIT
   * Gettext 0.22.5 (provides intl, LGPL-2.1-or-later)
-  * GLib2 2.83.4, LGPL-2.1-or-later
-  * Libffi 3.4.7, MIT
+  * GLib2 2.84.2, LGPL-2.1-or-later
+  * Libffi 3.5.1, MIT
   * Libiconv 1.18, GPL-3.0-or-later & LGPL-2.1-or-later
-  * Libxml2 2.13.5, MIT
+  * Libxml2 2.13.8, MIT
   * PCRE2 10.45, BSD
   * Zlib 1.3.1, zlib/libpng
   
