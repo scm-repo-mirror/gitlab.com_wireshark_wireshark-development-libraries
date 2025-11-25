@@ -61,7 +61,7 @@ License: MIT
 CRT: Universal CRT  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts  
 
-### Package: falcosecurity-libs-0.21.0-1-arm64-ws.7z, falcosecurity-libs-0.21.0-1-x64-ws.7z
+### Package: falcosecurity-libs-0.22.2-1-arm64-ws.7z, falcosecurity-libs-0.22.2-1-x64-ws.7z
 
 Location: https://github.com/falcosecurity/libs  
 Description: System call capture and inspection  
@@ -69,14 +69,14 @@ License: Apache 2.0
 CRT: Universal CRT  
 Local Change: Compiled using Visual Studio 2022  
 
-### Package: falcosecurity-plugins-2025-09-09-1-arm64-ws.7z falcosecurity-plugins-2025-08-20-1-x64-ws.7z
+### Package: falcosecurity-plugins-2025-11-24-1-arm64-ws.7z falcosecurity-plugins-2025-11-24-1-x64-ws.7z
 
 Location: https://github.com/falcosecurity/plugins  
 Description: Data source plugins for Falco libs
 Included libraries, versions, and licenses:
-* cloudtrail 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
-* gcpaudit 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
-* k8saudit 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
+* cloudtrail ce0b941f51c0114a2c012b516e654e9f8332925f, Apache-2.0
+* gcpaudit ce0b941f51c0114a2c012b516e654e9f8332925f, Apache-2.0
+* k8saudit ce0b941f51c0114a2c012b516e654e9f8332925f, Apache-2.0
 Local Change: Compiled using go and LLVM+MinGW
 
 ### Package: gnutls-3.8.11-1-arm64-mingw-dynamic-ws.7z, gnutls-3.8.11-1-x64-mingw-dynamic-ws.7z

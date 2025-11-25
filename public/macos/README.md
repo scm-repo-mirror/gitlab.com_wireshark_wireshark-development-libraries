@@ -66,7 +66,7 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: falcosecurity-libs-bundle-0.21.0-1-macos-universal.tar.xz
+### Package: falcosecurity-libs-bundle-0.22.2-2-macos-universal.tar.xz
 
 Description: Falco libraries (libscap and libsinsp) bundle  
 Included libraries, versions, and licenses:
@@ -74,19 +74,19 @@ Included libraries, versions, and licenses:
 * JsonCpp 1.9.5, MIT
 * oneTBB 2022.1.0, Apache-2.0
 * RE2 2022-06-01, BSD-3-Clause
-* Falco libs 0.21.0, Apache-2.0
+* Falco libs 0.22.2, Apache-2.0
 
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: falcosecurity-plugins-2025-09-09-1-macos-universal.tar.xz
+### Package: falcosecurity-plugins-2025-11-24-1-macos-universal.tar.xz
 
 Location: https://github.com/falcosecurity/plugins  
 Description: Data source plugins for Falco libs
 Included libraries, versions, and licenses:
-* cloudtrail 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
-* gcpaudit 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
-* k8saudit 3916d85377a5ead47081451af2e4238aea2fdcec, Apache-2.0
+* cloudtrail ce0b941f51c0114a2c012b516e654e9f8332925f, Apache-2.0
+* gcpaudit ce0b941f51c0114a2c012b516e654e9f8332925f, Apache-2.0
+* k8saudit ce0b941f51c0114a2c012b516e654e9f8332925f, Apache-2.0
 
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
