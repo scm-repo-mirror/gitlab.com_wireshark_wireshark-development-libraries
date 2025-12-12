@@ -33,7 +33,7 @@ License: MIT
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: c-ares-1.34.5-macos-universal.tar.xz
+### Package: c-ares-1.34.6-1-macos-universal.tar.xz
 
 Location: http://c-ares.haxx.se/  
 Description: Asynchronous DNS resolver library.  
