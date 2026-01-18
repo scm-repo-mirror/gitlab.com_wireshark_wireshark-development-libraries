@@ -66,12 +66,12 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: falcosecurity-libs-bundle-0.22.2-2-macos-universal.tar.xz
+### Package: falcosecurity-libs-bundle-0.23.1-1-macos-universal.tar.xz
 
 Description: Falco libraries (libscap and libsinsp) bundle  
 Included libraries, versions, and licenses:
 * uthash 1.9.8, BSD-1-Clause
-* JsonCpp 1.9.5, MIT
+* JsonCpp 1.9.6, MIT
 * oneTBB 2022.1.0, Apache-2.0
 * RE2 2022-06-01, BSD-3-Clause
 * Falco libs 0.22.2, Apache-2.0
