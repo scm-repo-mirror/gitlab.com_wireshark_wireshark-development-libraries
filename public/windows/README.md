@@ -127,7 +127,7 @@ License: libsmi (http://www.ibr.cs.tu-bs.de/projects/libsmi/COPYING.html)
 CRT: Universal CRT  
 Local changes: The package was created as described in README.Wireshark.  
 
-### Package: libssh-0.11.3-1-*-mingw-dynamic-ws.zip
+### Package: libssh-0.11.1-1-*-mingw-dynamic-ws.zip
 
 Location: https://www.libssh.org  
 Description: Multiplatform C library implementing the SSHv2 and SSHv1 protocol on client and server side  
