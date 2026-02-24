@@ -53,15 +53,15 @@ Included libraries, versions, and licenses:
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
 
-### Package: gnutls-bundle-3.8.11-1-macos-universal.tar.xz
+### Package: gnutls-bundle-3.8.12-1-macos-universal.tar.xz
 
 Description: GnuTLS library bundle  
 Included libraries, versions, and licenses:
 * GMP 6.3.0, LGPL-3.0-or-later, GPL-2.0-or-later
 * Nettle 3.10.2, LGPL-3.0-or-later, GPL-2.0-or-later
-* Libtasn1 4.20.0, LGPL-2.1-or-later  
-* p11-kit 0.25.10, BSD-3-Clause
-* GnuTLS 3.8.11, LGPL-2.1-or-later
+* Libtasn1 4.21.0, LGPL-2.1-or-later  
+* p11-kit 0.26.2, BSD-3-Clause
+* GnuTLS 3.8.12, LGPL-2.1-or-later
 
 Target: macOS 12.0  
 Local changes: Created using https://gitlab.com/wireshark/wireshark-vcpkg-scripts
